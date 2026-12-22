@@ -1,78 +1,172 @@
-# Hi, I'm João Henrique Silva de Miranda! 👋
+<img src="assets/hero.svg" width="846" alt="Animated pixel art of João in three places: an engineer typing in an office while the code appears on the screen, a researcher taking notes on a campus until an idea comes, and a scout leader at a campsite who throws his hat in the air.">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-João%20Henrique-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-henrique-silva-de-miranda)
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-1F5FA8?style=flat)](http://lattes.cnpq.br/2689403155478628)
-[![Email](https://img.shields.io/badge/Email-joaohsm13%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:joaohsm13@gmail.com)
+# Hi, I'm João Henrique
 
----
+I'm a software engineer and researcher. I graduated in Computer Science from PUC Goiás in 2026, and in 2027 I start my **M.Sc. in Computer Science at Unicamp**, working on computer vision. I've been in Scouting for more than 10 years.
 
-## 🚀 About Me
+<a href="https://www.linkedin.com/in/joao-henrique-silva-de-miranda"><img src="assets/link-linkedin.svg" height="36" align="absmiddle" alt="LinkedIn"></a>
+<a href="http://lattes.cnpq.br/2689403155478628"><img src="assets/link-lattes.svg" height="36" align="absmiddle" alt="Lattes"></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=joaohsm13@gmail.com"><img src="assets/link-email.svg" height="36" align="absmiddle" alt="Email joaohsm13@gmail.com"></a>
 
-Software Engineer at Global TI+RH Solutions, building AI systems in production for the Government of Goiás, Brazil, with a strong foundation in algorithms and data structures honed through participation in the Programming Marathon (ICPC). B.Sc. in Computer Science from PUC Goiás (2026), graduated Magna Cum Laude. As a Technological Development and Innovation Fellow (PIBITI/CNPq), I designed AI models (LSTM and SVR) for financial market asset prediction using technical analysis and data engineering. My undergraduate thesis tackled spectral screening of Staphylococcus spp. in hyperspectral images with YOLO26 and positive-unlabeled learning. I have extensive experience developing APIs and building robust systems using Python, C#, C/C++, and SQL, with specific expertise in Cloud AI implementation (GCP, Apigee, Gemini) and complex workflow automation via n8n. On the frontend, I focus on creating scalable interfaces with React and TypeScript. I utilize tools like Docker and GitHub to ensure efficient containerization, deployment, and technical collaboration flows. My professional background is complemented by over 10 years of experience in Scouting, where I consolidated essential leadership and teamwork skills.
+## Work for the State of Goiás
 
----
+Projects I worked on at Global TI+RH Solutions.
 
-## 🎓 Education
+<p>
+<img src="assets/health.svg" align="left" width="96" alt="Pixel art of a health unit">
+<b>Radar Saúde Digital</b>, State Department of Health<br>
+Connects public health units with state managers. I worked on the full stack.<br>
+<b>Built with:</b> Python, FastAPI, React, TypeScript, PostgreSQL and GCP<br>
+<b>Result:</b> Questionnaires are analyzed and turned into reports automatically.
+<br clear="left">
+</p>
 
-- **B.Sc. in Computer Science** *PUC Goiás | Graduated August 2026 | Magna Cum Laude (8.8/10)*
-- **Undergraduate Thesis (June 2026):** Spectral screening of Staphylococcus spp. in hyperspectral images with YOLO26 and positive-unlabeled learning. Advisor: Prof. Dr. Clarimar José Coelho.
-- **Machine Learning Specialization** *DeepLearning.AI and Stanford Online (2024)*
+<p>
+<img src="assets/booking.svg" align="left" width="96" alt="Pixel art of a calendar with a chat bubble">
+<b>Projeto Expresso</b>, General Secretariat of the Government<br>
+AI assistant for Vapt Vupt, one-stop government service centers like São Paulo's Poupatempo.<br>
+<b>Built with:</b> Python, Google ADK, Gemini API, Apigee and Cloud Functions<br>
+<b>Result:</b> People ask questions and book the appointment in the same place.
+<br clear="left">
+</p>
 
----
+<p>
+<img src="assets/taxi.svg" align="left" width="96" alt="Pixel art of a taxi">
+<b>Tax exemption for taxi drivers</b>, State Department of Economy<br>
+Checks the documents sent to request the vehicle tax (IPVA) exemption.<br>
+<b>Built with:</b> n8n, Gemini, Python, webhooks and PostgreSQL<br>
+<b>Result:</b> In production since April 2026.
+<br clear="left">
+</p>
 
-## 💼 Professional Experience
+<p>
+<img src="assets/openings.svg" align="left" width="96" alt="Pixel art of a list of openings under a magnifying glass">
+<b>Internship finder</b>, Organização das Voluntárias de Goiás<br>
+Gathers internship openings from different websites in one place.<br>
+<b>Built with:</b> Python, web scraping and REST APIs<br>
+<b>Result:</b> New openings are collected automatically.
+<br clear="left">
+</p>
 
-- **Software Engineer** @ *Global TI+RH Solutions (Sep/2025 to Present)* AI and full-stack development for the Government of Goiás: Python back-ends (FastAPI), React and TypeScript front-ends with Tailwind CSS, APIs designed and secured on Google Apigee, GCP (Cloud Functions, BigQuery, Cloud Run), Gemini integration via Vertex AI, n8n automations, Docker and Git/GitHub CI/CD workflows.
+## Bachelor's thesis
 
-- **Undergraduate Research Fellow (PIBITI/CNPq)** @ *PUC Goiás (Aug/2024 to Aug/2025)* Developed LSTM and SVR predictive models for financial markets. Applied meta-heuristics and Bayesian Optimization for hyperparameter tuning and published a scientific paper at XXXII SIMPEP. Advisor: Prof. Dr. Maria José Pereira Dantas.
+<p>
+<img src="assets/bacteria.svg" align="left" width="96" alt="Pixel art of a petri dish under a spectral scan line">
+<b>Finding bacteria in hyperspectral images</b>, PUC Goiás, 2026<br>
+An AI that looks for <i>Staphylococcus</i> in infrared images of laboratory plates.<br>
+<b>Built with:</b> Python, YOLO26 (PyTorch), SNV and positive-unlabeled learning<br>
+<b>Result:</b> Found all 3 reference strains in 19 samples (sensitivity 1.00, F1 0.75).<br>
+Advisor: Prof. Clarimar José Coelho. <a href="https://repositorio.pucgoias.edu.br/jspui/handle/123456789/10942">Read the thesis</a>
+<br clear="left">
+</p>
 
-- **Teaching Assistant (Algorithms and Data Structures)** @ *PUC Goiás (2023 to 2025)* Provided technical guidance in C++ and developed course materials.
+## Research fellowship
 
----
+<p>
+<img src="assets/stocks.svg" align="left" width="96" alt="Pixel art of a stock chart with a dotted forecast">
+<b>Forecasting stock prices with AI</b>, PUC Goiás (PIBITI/CNPq), 2024 to 2025<br>
+During my bachelor's, I built LSTM and SVR models for B3, the Brazilian stock exchange.<br>
+<b>Built with:</b> Python, genetic algorithms, particle swarm and Bayesian optimization<br>
+<b>Result:</b> A systematic review published at SIMPEP 2025.<br>
+Advisor: Prof. Maria José Pereira Dantas. <a href="https://repositorio.pucgoias.edu.br/jspui/bitstream/123456789/10324/1/Artigo_merged_carlos%20Henrique.pdf">Read the paper</a>
+<br clear="left">
+</p>
 
-## 💻 Key Projects
+## The path so far
 
-- **Radar Saúde Digital (Goiás State Department of Health):** Full-stack platform connecting health units to state management, with questionnaires, response analysis and automatic reports. Python, FastAPI, React, TypeScript, PostgreSQL, GCP.
-- **Projeto Expresso (General Secretariat of the Government of Goiás):** Multi-agent API built with Google's Agent Development Kit and Gemini to schedule appointments at Vapt-Vupt service centers.
-- **IPVA Exemption Pre-audit (Goiás State Department of Economy):** n8n workflows with Gemini for document validation, in production since April 2026.
-- **Hyperspectral Staphylococcus spp. Detection:** Thesis project utilizing YOLO26, SNV normalization and PU learning, reaching sensitivity of 1.00 and F1 of 0.75.
-- **Stock Analysis Platform:** Streamlit dashboard focused on technical analysis and B3 asset prediction (MLOps).
-- **Educational Compiler:** Developed lexical, syntactic, and semantic analysis for a Python-inspired language.
+<img src="assets/path.svg" width="846" alt="Pixel art of João at six stops on a trail: teaching at a blackboard in 2022, studying a stock chart in 2024, holding a laptop beside an office tower in 2025, scanning a plate of bacteria and then graduating in 2026, and arriving at Unicamp in 2027.">
 
----
+- **2022: Teaching assistant, PUC Goiás.** I helped students with Algorithms in C++ for four semesters, with Prof.&nbsp;Alexandre Ribeiro.
+- **2024: Research fellow, PUC Goiás (PIBITI/CNPq).** I spent a year using AI to forecast stock prices, with Prof.&nbsp;Maria José Pereira Dantas.
+- **2025: Software engineer, Global TI+RH Solutions (Google Cloud partner).** I built AI agents, APIs and full-stack apps for the Government of Goiás until the end of 2026.
+- **2026: Bachelor's thesis, PUC Goiás.** I trained an AI to find bacteria in hyperspectral images, with Prof.&nbsp;Clarimar José Coelho.
+- **2026: B.Sc. in Computer Science, PUC Goiás.** I finished in August, Magna Cum Laude, with 8.8/10 (GPA&nbsp;3.5/4.0).
+- **2027: M.Sc. in Computer Science, Unicamp.** I'll work on AI that recognizes people after they change clothes, even in places it has never seen, with Prof.&nbsp;Gabriel Bertocco. Topic: *Generalizable Cloth-Changing Person Re-Identification with Partially-Unannotated Training Data*.
 
-## 📄 Publications
+## Publications
 
-- Resource-Aware Climate Modeling for Regional Adaptation under Data Scarcity. DADA Workshop, IEEE COMPSAC 2026, Madrid, Spain.
-- O uso da Inteligência Artificial para previsão de preços no mercado financeiro. XXXII SIMPEP, Bauru, Brazil, 2025.
+- [Resource-Aware Climate Modeling for Regional Adaptation under Data Scarcity](https://ieeecompsac.computer.org/2026/final-program/). Co-author. DADA Workshop, IEEE COMPSAC 2026, Madrid.
+- [O uso da Inteligência Artificial para previsão de preços no mercado financeiro](https://repositorio.pucgoias.edu.br/jspui/bitstream/123456789/10324/1/Artigo_merged_carlos%20Henrique.pdf). Co-author. Systematic review of AI for price forecasting in financial markets, in Portuguese. XXXII SIMPEP, Bauru, 2025.
 
----
+## Awards and certifications
 
-## 🏆 Honors & Extracurriculars
+- **ICPC programming contest:** Honorable Mention three years in a row, 2022 to 2024. 5th place in Goiás and 107th in Brazil.
+- **Data Science Challenge, PUC Goiás, 2024:** 2nd place
+- **Metaheuristic Optimization Challenge, PUC Goiás, 2024:** 3rd place
+- **Google Cloud Certified Partner Specialist, 2026:** Gemini Enterprise Agent Development and Gemini Enterprise Deployment
+- **NVIDIA Deep Learning Institute, 2024:** [Disaster Risk Monitoring Using Satellite Imagery](https://learn.nvidia.com/certificates?id=ydPFuvWnSW6n29JSBwQJSw), certificate of competency
+- **DeepLearning.AI and Stanford Online, 2024:** [Machine Learning Specialization](https://coursera.org/verify/specialization/D6QFB2RSJFGN), 95 hours
 
-- **Magna Cum Laude Academic Merit:** Awarded by PUC Goiás, final average of 8.8/10.
-- **ICPC Programming Marathon:** 5th place regionally (GO) and 107th nationally.
-- **Honorary Merit Diploma:** Goiânia City Council (April 2026), for service to the community through Scouting.
-- **Hackathons:** 2 podium finishes (2nd and 3rd place) in agile development.
-- **Environmental Volunteering:** Active in reforestation projects with "Plantadores de Nascentes" NGO.
+## Tools I use
 
----
+- **AI:**
+  <img src="assets/tools/python.svg" height="28" align="absmiddle" alt="Python">
+  <img src="assets/tools/pytorch.svg" height="28" align="absmiddle" alt="PyTorch">
+  <img src="assets/tools/yolo.svg" height="28" align="absmiddle" alt="YOLO">
+  <img src="assets/tools/tensorflow.svg" height="28" align="absmiddle" alt="TensorFlow">
+  <img src="assets/tools/keras.svg" height="28" align="absmiddle" alt="Keras">
+  <img src="assets/tools/scikit-learn.svg" height="28" align="absmiddle" alt="scikit-learn">
+  <img src="assets/tools/pandas.svg" height="28" align="absmiddle" alt="pandas">
+- **Agents:**
+  <img src="assets/tools/gemini.svg" height="28" align="absmiddle" alt="Gemini">
+  <img src="assets/tools/google-adk.svg" height="28" align="absmiddle" alt="Google ADK">
+  <img src="assets/tools/n8n.svg" height="28" align="absmiddle" alt="n8n">
+- **Cloud:**
+  <img src="assets/tools/vertex-ai.svg" height="28" align="absmiddle" alt="Vertex AI">
+  <img src="assets/tools/apigee.svg" height="28" align="absmiddle" alt="Apigee">
+  <img src="assets/tools/cloud-run.svg" height="28" align="absmiddle" alt="Cloud Run">
+  <img src="assets/tools/cloud-functions.svg" height="28" align="absmiddle" alt="Cloud Functions">
+  <img src="assets/tools/bigquery.svg" height="28" align="absmiddle" alt="BigQuery">
+  <img src="assets/tools/docker.svg" height="28" align="absmiddle" alt="Docker">
+- **Back-end:**
+  <img src="assets/tools/fastapi.svg" height="28" align="absmiddle" alt="FastAPI">
+  <img src="assets/tools/csharp.svg" height="28" align="absmiddle" alt="C#">
+  <img src="assets/tools/dotnet.svg" height="28" align="absmiddle" alt=".NET">
+  <img src="assets/tools/cpp.svg" height="28" align="absmiddle" alt="C++">
+  <img src="assets/tools/postgresql.svg" height="28" align="absmiddle" alt="PostgreSQL">
+  <img src="assets/tools/sqlserver.svg" height="28" align="absmiddle" alt="SQL Server">
+- **Front-end:**
+  <img src="assets/tools/typescript.svg" height="28" align="absmiddle" alt="TypeScript">
+  <img src="assets/tools/react.svg" height="28" align="absmiddle" alt="React">
+  <img src="assets/tools/tailwind.svg" height="28" align="absmiddle" alt="Tailwind CSS">
 
-## 🛠️ Skills & Technologies
+## Away from the keyboard
 
-**Languages & Web:** ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/scouting.svg" width="120"><img src="assets/scouting.svg" align="left" width="180" alt="Pixel art of João leading a Scout patrol on a hike at sunset"></picture>
+<b>Scouting</b><br>
+More than 10 years in the movement.<br>
+Scout leader at Grupo Escoteiro Novo Horizonte, in Goiânia, until 2026.<br>
+Treasurer of the Goiás Rover commission in 2024.
+<br clear="left">
+</p>
 
-**Data, AI & Cloud:** ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/jamboree.svg" width="120"><img src="assets/jamboree.svg" align="left" width="180" alt="Pixel art of João lifting his hat beside Scouts from other countries"></picture>
+<b>World Scout Jamboree, 2019</b><br>
+A camp in the United States with Scouts from all over the world.
+<br clear="left">
+</p>
 
-**Tools:** Git, GitHub, Apigee, Gemini API, YOLO/Ultralytics, Streamlit, Jupyter, Linux/WSL.
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/honor.svg" width="120"><img src="assets/honor.svg" align="left" width="180" alt="Pixel art of João holding a diploma at the City Council"></picture>
+<b>Honored by the City Council of Goiânia, Goiás</b><br>
+Diploma of Merit for my dedication to Scouting.<br>
+Presented on April 15, 2026, at the Special Session in Honor of the Scouts.
+<br clear="left">
+</p>
+
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/reading.svg" width="120"><img src="assets/reading.svg" align="left" width="180" alt="Pixel art of João reading in an armchair on a rainy evening while a tentacle waves behind him"></picture>
+<b>Books</b><br>
+I like reading.<br>
+My favorite authors are Brandon Sanderson, who wrote <i>Mistborn</i>, and H. P. Lovecraft, who wrote <i>The Call of Cthulhu</i>.
+<br clear="left">
+</p>
+
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/watches.svg" width="120"><img src="assets/watches.svg" align="left" width="180" alt="Pixel art of a watch box with a steel watch, a digital watch and an empty slot"></picture>
+<b>Watches</b><br>
+I collect watches. I have a Casio Edifice and a G-Shock.
+<br clear="left">
+</p>
