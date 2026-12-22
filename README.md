@@ -86,7 +86,7 @@ Advisor: Prof. Maria José Pereira Dantas. <a href="https://repositorio.pucgoias
 ## Publications
 
 - [Resource-Aware Climate Modeling for Regional Adaptation under Data Scarcity](https://doi.org/10.1109/COMPSAC69091.2026.00375). Co-author. DADA Workshop, IEEE COMPSAC 2026, Madrid.
-- [O uso da Inteligência Artificial para previsão de preços no mercado financeiro](https://repositorio.pucgoias.edu.br/jspui/bitstream/123456789/10324/1/Artigo_merged_carlos%20Henrique.pdf). Co-author. Systematic review of AI for price forecasting in financial markets, in Portuguese. XXXII SIMPEP, Bauru, 2025.
+- [O uso da Inteligência Artificial para previsão de preços no mercado financeiro](https://doi.org/10.29327/18097189.1219424). Co-author. Systematic review of AI for price forecasting in financial markets, in Portuguese. XXXII SIMPEP, Bauru, 2025.
 
 ## Awards and certifications
 
