@@ -130,7 +130,7 @@ Advisor: Prof. Maria José Pereira Dantas. <a href="https://repositorio.pucgoias
   <img src="assets/tools/react.svg" height="28" align="absmiddle" alt="React">
   <img src="assets/tools/tailwind.svg" height="28" align="absmiddle" alt="Tailwind CSS">
 
-## Away from the keyboard
+## Away from keyboard
 
 <p>
 <picture><source media="(max-width: 600px)" srcset="assets/scouting.svg" width="120"><img src="assets/scouting.svg" align="left" width="180" alt="Pixel art of João leading a Scout patrol on a hike at sunset"></picture>
