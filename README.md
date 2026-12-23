@@ -69,7 +69,7 @@ Advisor: Prof. Clarimar José Coelho. <a href="https://repositorio.pucgoias.edu.
 During my bachelor's, I built LSTM and SVR models for B3, the Brazilian stock exchange.<br>
 <b>Built with:</b> Python, genetic algorithms, particle swarm and Bayesian optimization<br>
 <b>Result:</b> A systematic review published at SIMPEP 2025.<br>
-Advisor: Prof. Maria José Pereira Dantas. <a href="https://repositorio.pucgoias.edu.br/jspui/bitstream/123456789/10324/1/Artigo_merged_carlos%20Henrique.pdf">Read the paper</a>
+Advisor: Prof. Maria José Pereira Dantas. <a href="https://doi.org/10.29327/18097189.1219424">Read the paper</a>
 <br clear="left">
 </p>
 
