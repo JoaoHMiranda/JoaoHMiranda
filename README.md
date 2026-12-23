@@ -94,7 +94,6 @@ Advisor: Prof. Maria José Pereira Dantas. <a href="https://repositorio.pucgoias
 - **ICPC programming contest:** Honorable Mention three years in a row, 2022 to 2024. 5th place in Goiás and 107th in Brazil.
 - **Data Science Challenge, PUC Goiás, 2024:** 2nd place
 - **Metaheuristic Optimization Challenge, PUC Goiás, 2024:** 3rd place
-- **Google Cloud Certified Partner Specialist, 2026:** Gemini Enterprise Agent Development and Gemini Enterprise Deployment
 - **NVIDIA Deep Learning Institute, 2024:** [Disaster Risk Monitoring Using Satellite Imagery](https://learn.nvidia.com/certificates?id=ydPFuvWnSW6n29JSBwQJSw), certificate of competency
 - **DeepLearning.AI and Stanford Online, 2024:** [Machine Learning Specialization](https://coursera.org/verify/specialization/D6QFB2RSJFGN), 95 hours
 
