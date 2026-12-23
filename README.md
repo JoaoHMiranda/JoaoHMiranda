@@ -75,7 +75,7 @@ Advisor: Prof. Maria José Pereira Dantas. <a href="https://repositorio.pucgoias
 
 ## The path so far
 
-<img src="assets/path-places.svg" width="846" alt="Pixel art of João at six stops on a trail: teaching at a blackboard at PUC Goiás in 2022, studying a stock chart in 2024, holding a laptop beside the Global office tower in 2025, scanning a plate of bacteria and then graduating in 2026, and arriving at Unicamp in 2027.">
+<img src="assets/path-signs.svg" width="846" alt="Pixel art of João at six stops on a trail: teaching at a blackboard at PUC Goiás in 2022, studying a stock chart in 2024, holding a laptop beside the Global office tower in 2025, scanning a plate of bacteria and then graduating in 2026, and arriving at Unicamp in 2027.">
 
 - **2022: Teaching assistant, PUC Goiás.** I helped students with Algorithms in C++ for four semesters, with Prof.&nbsp;Alexandre Ribeiro.
 - **2024: Research fellow, PUC Goiás (PIBITI/CNPq).** I spent a year using AI to forecast stock prices, with Prof.&nbsp;Maria José Pereira Dantas.
