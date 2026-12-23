@@ -4,7 +4,7 @@
 
 I'm a software engineer and researcher. I graduated in Computer Science from PUC Goiás in 2026, and in 2027 I start my **M.Sc. in Computer Science at Unicamp**, working on computer vision. I've been in Scouting for more than 10 years.
 
-<a href="https://joaohenriquemiranda.com/en"><img src="assets/link-website.svg" height="36" align="absmiddle" alt="Website joaohenriquemiranda.com"></a>
+<a href="https://joaohenriquemiranda.com/en"><img src="assets/link-website.svg" height="36" align="absmiddle" alt="My website joaohenriquemiranda.com"></a>
 <a href="https://www.linkedin.com/in/joao-henrique-silva-de-miranda"><img src="assets/link-linkedin.svg" height="36" align="absmiddle" alt="LinkedIn"></a>
 <a href="http://lattes.cnpq.br/2689403155478628"><img src="assets/link-lattes.svg" height="36" align="absmiddle" alt="Lattes"></a>
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=joaohsm13@gmail.com"><img src="assets/link-email.svg" height="36" align="absmiddle" alt="Email joaohsm13@gmail.com"></a>
